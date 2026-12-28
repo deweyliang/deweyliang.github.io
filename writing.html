@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing · Dewey Liang</title>
+  <meta name="description" content="Writing by Dewey Liang.">
+  <!-- Koi tab icon, built in so it always loads (same picture as images/icon.png) -->
+  <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAABYklEQVR4nO2ZvWpCQRCFY0gtNsEHELTJA5gq2CkI6XwUH8I3STpBMK02Sa+NlnaSJlhY261jcLgz3Lv3MHC+alncn8PZ4/7cxsfm8BCZR/QEykIBaCgADQWgecrR6Wg5vlu/HC0qHyu8AxSAprIMaOs+R/8yS+EdoAA07gxMeq1UPr73U/ms/L49/7m2FfWfu7/CsSy5Cu8ABaAxZUBb92V4mw7v1q9mX65+wjtAAWjUDMh133t5TeV1p7hT+d/v5SYbg+KIhneAAtCY9oHd9juVq9oHvGj36fAOUACahuX7gNwTJFoeLPuA1laehSzvS+EdoAA0pn1A3l9lHsqcebznfo3wDlAAGve7kPaek+ObgGyr9R/eAQpAYzoLedHe8nMQ3gEKQJMlA3US3gEKQKOehbrPzVTe/55qmcz/cTXkfMI7QAFo1Axo6967Rr1424Z3gALQuO/Ede4JFsI7QAFoLrPZVn+hgnmMAAAAAElFTkSuQmCC">
+  <link rel="apple-touch-icon" href="images/icon-large.png">
+  <link rel="canonical" href="https://deweyliang.github.io/writing">
+  <!-- Card shown when the link is shared -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://deweyliang.github.io/writing">
+  <meta property="og:title" content="Writing · Dewey Liang">
+  <meta property="og:description" content="Computer science at the University of Toronto. Machine learning for cancer and language research.">
+  <meta property="og:image" content="https://deweyliang.github.io/images/share.png">
+  <meta property="og:image:alt" content="Dewey Liang, over a pixel-art koi pond with the Vancouver and Toronto skylines">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    // Apply a saved theme before the page paints
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="water" aria-hidden="true"></canvas>
+  <canvas id="pond" aria-hidden="true"></canvas>
+
+  <main>
+    <header>
+      <h1>Dewey Liang</h1>
+      <nav class="tabs" aria-label="Pages">
+        <a href="./">About</a>
+        <a href="writing" aria-current="page">Writing</a>
+      </nav>
+      <button id="theme" type="button" aria-label="Switch between light and dark">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
+      </button>
+    </header>
+
+    <section>
+      <h2>Writing</h2>
+      <p class="note">Nothing here yet.</p>
+      <!-- To add a piece, delete the line above and copy this, newest first:
+      <ul>
+        <li>
+          <div class="row"><p><a class="peek" href="LINK" data-title="TITLE">TITLE</a></p><span class="date">Jan 2027</span></div>
+          <p class="note">One line about it.</p>
+        </li>
+      </ul>
+      -->
+    </section>
+  </main>
+
+  <footer aria-hidden="true"><canvas id="skyline"></canvas></footer>
+
+  <a id="preview" tabindex="-1"><img alt="" hidden><div><strong></strong><span></span></div></a>
+
+  <script src="site.js"></script>
+</body>
+</html>
