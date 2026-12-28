@@ -41,7 +41,7 @@ h1 { font-size: 21px; font-weight: 600; letter-spacing: -0.01em; }
 #theme:hover { color: var(--text); }
 #theme svg { display: block; width: 20px; height: 20px; }
 
-.intro { margin-top: 12px; color: var(--muted); }
+.intro { margin-top: 39px; color: var(--muted); }
 .intro p + p { margin-top: 14px; }
 
 section { margin-top: 52px; }
