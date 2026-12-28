@@ -345,3 +345,21 @@ requestAnimationFrame(frame);
 addEventListener("resize", setup);
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paint);
 document.getElementById("theme").addEventListener("click", paint);
+
+// View counter, left of About. Counts once per visit, and only on the live site.
+// Uses abacus.jasoncameron.dev (free, no account); nothing shows if it is down
+(async () => {
+  let counted = location.hostname !== "deweyliang.github.io";
+  try { counted ||= !!sessionStorage.getItem("counted"); } catch {}
+  try {
+    const reply = await fetch("https://abacus.jasoncameron.dev/" + (counted ? "get" : "hit") + "/t7f124fe6ad0a/views", { referrerPolicy: "no-referrer" });
+    if (!reply.ok) return;
+    const { value } = await reply.json();
+    if (!Number.isFinite(value)) return;
+    try { if (!counted) sessionStorage.setItem("counted", "1"); } catch {}
+    const views = document.createElement("p");
+    views.id = "views";
+    views.textContent = value.toLocaleString("en") + (value === 1 ? " view" : " views");
+    document.querySelector(".tabs").before(views);
+  } catch {}
+})();

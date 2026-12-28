@@ -111,3 +111,11 @@ footer { overflow: hidden; }
 #preview span { color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* View counter, left of About; on phones there is no room, so it sits in the top right corner */
+#views { margin: 2px 20px 0 auto; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#views + .tabs { margin-left: 0; }
+@media (max-width: 520px) {
+  #views { position: absolute; top: 14px; right: 20px; margin: 0; }
+  #views + .tabs { margin-left: auto; }
+}
