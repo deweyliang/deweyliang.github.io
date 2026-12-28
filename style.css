@@ -62,13 +62,13 @@ li + li { margin-top: 18px; }
 }
 
 /* Highlighted names that open a preview */
-.peek {
+.peek, .post {
   color: var(--text); background: var(--chip); text-decoration: none;
   padding: 2px 7px; border-radius: 6px;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
   transition: background-color .15s;
 }
-.peek:hover, .peek[aria-describedby] { background: var(--chip-hover); }
+.peek:hover, .post:hover, .peek[aria-describedby] { background: var(--chip-hover); }
 
 /* Logo beside a name, kept on the same line as its first word */
 .mark { white-space: nowrap; }
